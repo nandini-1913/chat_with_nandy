@@ -1,0 +1,7 @@
+- `[x]` Create `lib/chat_screen.dart` with UI components
+    - `[x]` Implement `ChatHeader` with profile dropdown
+    - `[x]` Implement Welcome section and suggestion cards
+    - `[x]` Implement Chat message list (User & AI)
+    - `[x]` Implement `ChatInputBar`
+- `[x]` Update `lib/login_screen.dart` to navigate to `ChatScreen`
+- `[x]` Manual verification of the UI flow
